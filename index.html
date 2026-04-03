@@ -9,6 +9,18 @@
 <body>
     <div class="container">
         <div class="todo-app">
+            <div class="top-controls">
+                <div class="language-switch">
+                    <button id="langZh" class="lang-btn active">中文</button>
+                    <button id="langEn" class="lang-btn">English</button>
+                </div>
+                <div class="theme-switch">
+                    <button class="theme-btn" data-theme="light" title="浅色"></button>
+                    <button class="theme-btn" data-theme="dark" title="深色"></button>
+                    <button class="theme-btn" data-theme="pink" title="粉色"></button>
+                    <button class="theme-btn" data-theme="blue" title="蓝色"></button>
+                </div>
+            </div>
             <header class="header">
                 <h1>📋 我的待办清单</h1>
                 <p class="subtitle">记录你的每一个任务</p>
@@ -26,6 +38,14 @@
                     ➕ 添加任务
                 </button>
             </div>
+            <div class="priority-section">
+                <label for="prioritySelect" class="priority-label">优先级：</label>
+                <select id="prioritySelect" class="priority-select">
+                    <option value="medium">中</option>
+                    <option value="high">高</option>
+                    <option value="low">低</option>
+                </select>
+            </div>
 
             <div class="stats">
                 <span class="stat-item">
@@ -36,9 +56,14 @@
                     <span class="stat-count" id="completedCount">0</span>
                     <span class="stat-label">已完成</span>
                 </span>
-                <button id="clearCompleted" class="clear-btn">
-                    清空已完成
-                </button>
+                <div class="btn-group">
+                    <button id="clearCompleted" class="clear-btn">
+                        清空已完成
+                    </button>
+                    <button id="clearAll" class="clear-btn danger">
+                        全部清空
+                    </button>
+                </div>
             </div>
 
             <ul id="taskList" class="task-list">
